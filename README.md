@@ -18,7 +18,7 @@
 | T13 | web/estilos | William | William | William | integrado |[ver PR](https://github.com/vane-y/Proyecto-1A/commit/7eaa014aca4f0ed2710fd539c08b1a565de72d29) |
 | T14 | docs/presentacion |William | William | William  | integrado |[Ver PR]( https://github.com/vane-y/Proyecto-1A/pull/8) |
 | T15 | docs/portada-repo | William | William |William  | integrado |  |
-| T16 | revision/final | William | William| William  | integrado |  |
+| T16 | revision/final | William | William| William  | integrad |  |
 
 
 ## Información adicional
